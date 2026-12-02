@@ -15,6 +15,7 @@ const EXTRA_REPOS = [
   "karlmoriaty/XSocialMiner",
   "karlmoriaty/OfficeCTRL",
   "karlmoriaty/RunesHela",
+  "karlmoriaty/3d-map-everywhere",
 ];
 
 const REPO_FIELDS = `name
@@ -67,6 +68,7 @@ if (!response.ok || payload.errors) {
 const DISPLAY_ORDER = [
   "AxurePR-return-rp",
   "interior-moodboard-3d",
+  "3d-map-everywhere",
   "handlebars-rust",
   "neocmakelsp",
 ];

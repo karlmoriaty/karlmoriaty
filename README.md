@@ -29,44 +29,47 @@ Feel free to look around! I hope you enjoy my projects, and don't forget to leav
 </p>
 
 <p align="center">
+<a href="https://github.com/karlmoriaty/3d-map-everywhere"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/3d-map-everywhere.svg">
+<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/3d-map-everywhere.svg" alt="3d-map-everywhere" width="48%">
+</picture></a>
 <a href="https://github.com/Runesgalder/Runesgalder"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/runesgalder.svg">
 <img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/runesgalder.svg" alt="Runesgalder" width="48%">
 </picture></a>
+</p>
+
+<p align="center">
 <a href="https://github.com/karlmoriaty/OfficeCTRL"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/officectrl.svg">
 <img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/officectrl.svg" alt="OfficeCTRL" width="48%">
 </picture></a>
-</p>
-
-<p align="center">
 <a href="https://github.com/karlmoriaty/runesvaner"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/runesvaner.svg">
 <img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/runesvaner.svg" alt="runesvaner" width="48%">
 </picture></a>
+</p>
+
+<p align="center">
 <a href="https://github.com/karlmoriaty/RunesHela"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/runeshela.svg">
 <img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/runeshela.svg" alt="RunesHela" width="48%">
 </picture></a>
-</p>
-
-<p align="center">
 <a href="https://github.com/karlmoriaty/ClientLedger"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/clientledger.svg">
 <img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/clientledger.svg" alt="ClientLedger" width="48%">
 </picture></a>
+</p>
+
+<p align="center">
 <a href="https://github.com/karlmoriaty/markdig"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/markdig.svg">
 <img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/markdig.svg" alt="markdig" width="48%">
 </picture></a>
-</p>
-
-<p align="center">
 <a href="https://github.com/karlmoriaty/XSocialMiner"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/xsocialminer.svg">
 <img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/xsocialminer.svg" alt="XSocialMiner" width="48%">
 </picture></a>
-
 </p>
 <!-- repositories:end -->
 

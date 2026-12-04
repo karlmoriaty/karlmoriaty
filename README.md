@@ -126,7 +126,7 @@ C# 是我最喜欢的编程语言，我也喜欢使用 Go 和 TypeScript，并�
 
 | GitHub Stats | Most Used Languages |
 |:---:|:---:|
-| ![GitHub stats](https://github-readme-stats.vercel.app/api?username=karlmoriaty&show_icons=true&include_all_commits=true&count_private=true&hide_border=true) | ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karlmoriaty&layout=compact&langs_count=8&hide_border=true) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/stats/dark/github-stats.svg"><img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/stats/light/github-stats.svg" alt="GitHub stats"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/stats/dark/top-languages.svg"><img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/stats/light/top-languages.svg" alt="Top languages"></picture> |
 
 ## Languages and Tools
 

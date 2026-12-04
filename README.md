@@ -18,20 +18,20 @@ Feel free to look around! I hope you enjoy my projects, and don't forget to leav
 
 <!-- repositories:start -->
 <p align="center">
-<a href="https://github.com/karlmoriaty/AxurePR-return-rp"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/axurepr-return-rp.svg">
-<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/axurepr-return-rp.svg" alt="AxurePR-return-rp" width="48%">
-</picture></a>
 <a href="https://github.com/karlmoriaty/interior-moodboard-3d"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/interior-moodboard-3d.svg">
 <img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/interior-moodboard-3d.svg" alt="interior-moodboard-3d" width="48%">
 </picture></a>
-</p>
-
-<p align="center">
 <a href="https://github.com/karlmoriaty/3d-map-everywhere"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/3d-map-everywhere.svg">
 <img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/3d-map-everywhere.svg" alt="3d-map-everywhere" width="48%">
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/karlmoriaty/AxureRP-return-rp"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/axurerp-return-rp.svg">
+<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/axurerp-return-rp.svg" alt="AxureRP-return-rp" width="48%">
 </picture></a>
 <a href="https://github.com/Runesgalder/Runesgalder"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/runesgalder.svg">
@@ -40,9 +40,9 @@ Feel free to look around! I hope you enjoy my projects, and don't forget to leav
 </p>
 
 <p align="center">
-<a href="https://github.com/karlmoriaty/OfficeCTRL"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/officectrl.svg">
-<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/officectrl.svg" alt="OfficeCTRL" width="48%">
+<a href="https://github.com/karlmoriaty/office-command-operate"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/office-command-operate.svg">
+<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/office-command-operate.svg" alt="office-command-operate" width="48%">
 </picture></a>
 <a href="https://github.com/karlmoriaty/runesvaner"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/runesvaner.svg">

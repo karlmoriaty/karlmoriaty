@@ -66,9 +66,9 @@ if (!response.ok || payload.errors) {
 }
 
 const DISPLAY_ORDER = [
-  "AxurePR-return-rp",
-  "interior-moodboard-3d",
+  "AxureRP-return-rp",
   "3d-map-everywhere",
+  "interior-moodboard-3d",
   "handlebars-rust",
   "neocmakelsp",
 ];

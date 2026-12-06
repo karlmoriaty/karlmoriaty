@@ -187,7 +187,7 @@ function wrapDescription(text, maxWidth = 386, maxLines = 2) {
     const head = spaceIndex > 0 ? line.slice(0, spaceIndex) : "";
     if (head && widthOf(head) >= maxWidth * 0.5) {
       finish(head);
-      line = line.slice(spaceIndex + 1) + (char === " " ? "" : char);
+      line = line.slice(spaceIndex + 1) + char;
     } else {
       finish(line);
       line = char === " " ? "" : char;

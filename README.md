@@ -1,6 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-editorial-dark.svg">
+  <img src="assets/readme-editorial-light.svg" alt="Karl Moriaty — security minded, craft obsessed. Cybersecurity student, C# and Rust developer, open-source maintainer." width="100%">
+</picture>
+
 <div align="center">
 
-# Karl Moriaty
+<br>
 
 **Cybersecurity student · C# / Rust developer · Open-source maintainer**
 

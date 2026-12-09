@@ -101,7 +101,7 @@ C# 是我最喜欢的编程语言，我也喜欢使用 Go 和 TypeScript，并�
 
 目前我主要活跃在全栈技术栈中（以桌面开发和调配工具为主）：后端主要使用 C#、Go、Rust、Node.js，前端主要使用 TypeScript、HTML、CSS、Vue。当然其他的编程语言也很好，例如c/c++，但是由于c/c++需要频繁处理边界效应和内存管理等情况，因此我并不喜欢使用c/c++进行开发，个人能力和喜好问题请大家多多包容。其他的编程语言或多或少我也接触过，不过个人偏好 C#、Rust、TypeScript等编程语言。数据库的话我将其单独列出来，我对于不同的情况有不同的处理：一般情况我会使用PostgreSQL，需要用到临时存储的情况例如网页的临时缓存我会使用Redis，SQLite我一遍用于开发测试期的临时数据库，MySQL我之前喜欢用（因为学校老师都教这个，所以之前用得很多）但是现在正在逐步转移到PostgreSQL
 
-以前参与过ffmpeg管道法合并视频和格式转换部分的维护工作，现在是 [handlebars-rust](https://github.com/sunng87/handlebars-rust) 的 write 权限维护者，也是 [nextron](https://github.com/saltyshiomix/nextron)（Next.js + Electron 应用脚手架，4.4k+ star）的 write 权限协作者，在一门课程期间为了更好地完成老师作业也为了便捷我的同学们，我写了 [return_rp](https://github.com/karlmoriaty/AxurePR-return-rp)（Axure RP MCP 服务器），同时我正在开发一个原生游戏引擎 [GloamingLegend](https://github.com/karlmoriaty/GloamingLegend) 和一个 AI 翻唱工具 [Azzer](https://github.com/karlmoriaty/azzer)。如果有愿意了解一下的可以试试看，如果你对我正在开发的项目感兴趣可以加入我一起开发/研究/维护。
+以前参与过ffmpeg .(https://www.ffmpeg.org/). 管道法合并视频和格式转换部分的维护工作，现在是 [handlebars-rust](https://github.com/sunng87/handlebars-rust) 的 write 权限维护者，也是 [nextron](https://github.com/saltyshiomix/nextron)（Next.js + Electron 应用脚手架，4.4k+ star）的 write 权限协作者，在一门课程期间为了更好地完成老师作业也为了便捷我的同学们，我写了 [return_rp](https://github.com/karlmoriaty/AxurePR-return-rp)（Axure RP MCP 服务器），同时我正在开发一个原生游戏引擎 [GloamingLegend](https://github.com/karlmoriaty/GloamingLegend) 和一个 AI 翻唱工具 [Azzer](https://github.com/karlmoriaty/azzer)。如果有愿意了解一下的可以试试看，如果你对我正在开发的项目感兴趣可以加入我一起开发/研究/维护。
 
 我非常喜欢玩 Minecraft 和英雄联盟，也喜欢一些格斗游戏（比如火影忍者、死神 VS 火影）。如果有喜欢玩的可以加个好友一起玩。
 

@@ -66,7 +66,13 @@ Feel free to look around! I hope you enjoy my projects, and don't forget to leav
 </picture></a>
 </p>
 
+<p align="center">
+<a href="https://github.com/karlmoriaty/XSocialMiner"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/xsocialminer.svg">
+<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/xsocialminer.svg" alt="XSocialMiner" width="48%">
+</picture></a>
 
+</p>
 <!-- repositories:end -->
 
 ## Open Source

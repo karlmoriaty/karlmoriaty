@@ -13,9 +13,10 @@ const EXTRA_REPOS = [
   "karlmoriaty/ClientLedger",
   "karlmoriaty/markdig",
   "karlmoriaty/XSocialMiner",
-  "karlmoriaty/OfficeCTRL",
+  "karlmoriaty/office-command-operate",
   "karlmoriaty/RunesHela",
   "karlmoriaty/3d-map-everywhere",
+  "karlmoriaty/GloamingLegend",
 ];
 
 const REPO_FIELDS = `name

@@ -38,16 +38,16 @@ Feel free to look around! I hope you enjoy my projects, and don't forget to leav
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/interior-moodboard-3d.svg">
 <img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/interior-moodboard-3d.svg" alt="interior-moodboard-3d" width="48%">
 </picture></a>
-<a href="https://github.com/karlmoriaty/office-command-operate"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/office-command-operate.svg">
-<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/office-command-operate.svg" alt="office-command-operate" width="48%">
+<a href="https://github.com/karlmoriaty/RunesHela"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/runeshela.svg">
+<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/runeshela.svg" alt="RunesHela" width="48%">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/karlmoriaty/RunesHela"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/runeshela.svg">
-<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/runeshela.svg" alt="RunesHela" width="48%">
+<a href="https://github.com/karlmoriaty/office-command-operate"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/office-command-operate.svg">
+<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/office-command-operate.svg" alt="office-command-operate" width="48%">
 </picture></a>
 <a href="https://github.com/karlmoriaty/GloamingLegend"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/gloaminglegend.svg">

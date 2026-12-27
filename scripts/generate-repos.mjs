@@ -280,9 +280,13 @@ function readmeBlock() {
     const pair = repos.slice(index, index + 2);
     const cells = pair.map((repo) => {
       const slug = slugOf(repo.name);
+      const svg = readFileSync(`${assetsDir}light/${slug}.svg`, "utf8");
+      let hash = 0;
+      for (const char of svg) hash = (hash * 31 + char.codePointAt(0)) >>> 0;
+      const version = hash.toString(36);
       return `<a href="${esc(repo.url)}"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="${RAW_BASE}/dark/${slug}.svg">
-<img src="${RAW_BASE}/light/${slug}.svg" alt="${esc(repo.name)}" width="48%">
+<source media="(prefers-color-scheme: dark)" srcset="${RAW_BASE}/dark/${slug}.svg?v=${version}">
+<img src="${RAW_BASE}/light/${slug}.svg?v=${version}" alt="${esc(repo.name)}" width="48%">
 </picture></a>`;
     });
     while (cells.length < 2) cells.push("");

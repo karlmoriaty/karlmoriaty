@@ -19,6 +19,11 @@ const EXTRA_REPOS = [
   "karlmoriaty/GloamingLegend",
 ];
 
+const EXCLUDE_REPOS = new Set([
+  "karlmoriaty/RunesHela",
+  "karlmoriaty/GloamingLegend",
+]);
+
 const REPO_FIELDS = `name
           nameWithOwner
           url
@@ -79,6 +84,7 @@ const extras = EXTRA_REPOS.map((_, index) => payload.data?.[`extra${index}`]).fi
 const seen = new Set();
 const fetched = [...pinned, ...extras].filter((repo) => {
   if (!repo || !repo.name || repo.isPrivate) return false;
+  if (EXCLUDE_REPOS.has(repo.nameWithOwner)) return false;
   if (seen.has(repo.nameWithOwner)) return false;
   seen.add(repo.nameWithOwner);
   return true;

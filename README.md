@@ -38,20 +38,9 @@ Feel free to look around! I hope you enjoy my projects, and don't forget to leav
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/interior-moodboard-3d.svg?v=au39nz">
 <img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/interior-moodboard-3d.svg?v=au39nz" alt="interior-moodboard-3d" width="48%">
 </picture></a>
-<a href="https://github.com/karlmoriaty/RunesHela"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/runeshela.svg?v=1ufsn30">
-<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/runeshela.svg?v=1ufsn30" alt="RunesHela" width="48%">
-</picture></a>
-</p>
-
-<p align="center">
 <a href="https://github.com/karlmoriaty/office-command-operate"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/office-command-operate.svg?v=112os4s">
 <img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/office-command-operate.svg?v=112os4s" alt="office-command-operate" width="48%">
-</picture></a>
-<a href="https://github.com/karlmoriaty/GloamingLegend"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/gloaminglegend.svg?v=mmlpm6">
-<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/gloaminglegend.svg?v=mmlpm6" alt="GloamingLegend" width="48%">
 </picture></a>
 </p>
 

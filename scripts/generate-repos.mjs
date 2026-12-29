@@ -20,7 +20,6 @@ const EXTRA_REPOS = [
 ];
 
 const EXCLUDE_REPOS = new Set([
-  "karlmoriaty/RunesHela",
   "karlmoriaty/GloamingLegend",
 ]);
 
@@ -72,11 +71,14 @@ if (!response.ok || payload.errors) {
 }
 
 const DISPLAY_ORDER = [
-  "AxureRP-return-rp",
   "3d-map-everywhere",
-  "interior-moodboard-3d",
-  "handlebars-rust",
-  "neocmakelsp",
+  "Runesgalder",
+  "office-command-operate",
+  "RunesHela",
+  "runesvaner",
+  "ClientLedger",
+  "markdig",
+  "XSocialMiner",
 ];
 
 const pinned = (payload.data?.user?.pinnedItems.nodes || []).filter(Boolean);

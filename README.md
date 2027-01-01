@@ -39,8 +39,8 @@ Feel free to look around! I hope you enjoy my projects, and don't forget to leav
 <img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/office-command-operate.svg?v=112os4s" alt="office-command-operate" width="48%">
 </picture></a>
 <a href="https://github.com/karlmoriaty/RunesHela"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/runeshela.svg?v=cc4tsj">
-<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/runeshela.svg?v=cc4tsj" alt="RunesHela" width="48%">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/dark/runeshela.svg?v=1ufsn30">
+<img src="https://raw.githubusercontent.com/karlmoriaty/karlmoriaty/main/assets/repos/light/runeshela.svg?v=1ufsn30" alt="RunesHela" width="48%">
 </picture></a>
 </p>
 
